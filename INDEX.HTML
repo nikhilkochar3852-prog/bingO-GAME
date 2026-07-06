@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Glass BINGO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="glass-panel">
+        <h1>BINGO <span class="neon-text">NEON</span></h1>
+        <div class="status-bar">
+            <h2 id="turn-indicator">Player 1's Turn</h2>
+            <button id="voice-btn" class="btn neon-btn">🎤 Voice Input</button>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <div class="player-section glass-panel" id="player1-section">
+            <div class="player-header">
+                <h2>Player 1</h2>
+                <div class="bingo-word" id="p1-word">_ _ _ _ _</div>
+            </div>
+            <div class="grid" id="board-1"></div>
+        </div>
+
+        <div class="history-sidebar glass-panel">
+            <h3>Called History</h3>
+            <ul id="history-list"></ul>
+        </div>
+
+        <div class="player-section glass-panel" id="player2-section">
+            <div class="player-header">
+                <h2>Player 2</h2>
+                <div class="bingo-word" id="p2-word">_ _ _ _ _</div>
+            </div>
+            <div class="grid" id="board-2"></div>
+        </div>
+    </main>
+
+    <div id="keypad-modal" class="modal hidden">
+        <div class="glass-panel keypad-container">
+            <h3>Select a Number</h3>
+            <div id="keypad-grid" class="keypad-grid"></div>
+            <button id="close-keypad" class="btn">Cancel</button>
+        </div>
+    </div>
+
+    <div id="winner-modal" class="modal hidden">
+        <div class="glass-panel winner-content">
+            <h1 id="winner-text" class="neon-text">PLAYER WINS!</h1>
+            <div class="modal-actions">
+                <button id="btn-same-board" class="btn neon-btn">Keep Same Board</button>
+                <button id="btn-new-board" class="btn">New Random Board</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
